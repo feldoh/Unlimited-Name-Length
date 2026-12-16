@@ -23,20 +23,60 @@
     </Reference>
     
     
-  </ItemGroup>
+      <Reference Include="UnityStubs">
+      <HintPath Condition="Exists(' + "'" + 'D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data' + "'" + ')">D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/UnityStubs.dll</HintPath>
+      <HintPath Condition="!Exists(' + "'" + 'D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data' + "'" + ')">../../../../../RimWorldWin64_Data/UnityStubs.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Waylith">
+      <HintPath Condition="Exists(' + "'" + 'D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data' + "'" + ')">D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/Waylith.dll</HintPath>
+      <HintPath Condition="!Exists(' + "'" + 'D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data' + "'" + ')">../../../../../RimWorldWin64_Data/Waylith.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+</ItemGroup>
   <ItemGroup>
     <Content Condition="Exists('../../../../../Data')" Include="../../../../../Data/**/*">
       <Link>Attached/Rimworld/%(RecursiveDir)/%(FileName)%(Extension)</Link>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Content>
-  </ItemGroup>
+      <Reference Include="UnityStubs">
+      <HintPath Condition="Exists(' + "'" + 'D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data' + "'" + ')">D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/UnityStubs.dll</HintPath>
+      <HintPath Condition="!Exists(' + "'" + 'D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data' + "'" + ')">../../../../../RimWorldWin64_Data/UnityStubs.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Waylith">
+      <HintPath Condition="Exists(' + "'" + 'D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data' + "'" + ')">D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/Waylith.dll</HintPath>
+      <HintPath Condition="!Exists(' + "'" + 'D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data' + "'" + ')">../../../../../RimWorldWin64_Data/Waylith.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+</ItemGroup>
   <ItemGroup>
     <PackageReference Include="Lib.Harmony" Version="3.*-*" ExcludeAssets="runtime" />
     <PackageReference Include="System.Data.DataSetExtensions" Version="4.5.0" />
-  </ItemGroup>
+      <Reference Include="UnityStubs">
+      <HintPath Condition="Exists(' + "'" + 'D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data' + "'" + ')">D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/UnityStubs.dll</HintPath>
+      <HintPath Condition="!Exists(' + "'" + 'D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data' + "'" + ')">../../../../../RimWorldWin64_Data/UnityStubs.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Waylith">
+      <HintPath Condition="Exists(' + "'" + 'D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data' + "'" + ')">D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/Waylith.dll</HintPath>
+      <HintPath Condition="!Exists(' + "'" + 'D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data' + "'" + ')">../../../../../RimWorldWin64_Data/Waylith.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+</ItemGroup>
   <ItemGroup Condition="'@(Reference->WithMetadataValue('Identity', 'Assembly-CSharp')->Metadata('HintPath')->Exists())' == ''">
     <PackageReference Include="Krafs.Rimworld.Ref" Version="1.7-*" />
-  </ItemGroup>
+      <Reference Include="UnityStubs">
+      <HintPath Condition="Exists(' + "'" + 'D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data' + "'" + ')">D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/UnityStubs.dll</HintPath>
+      <HintPath Condition="!Exists(' + "'" + 'D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data' + "'" + ')">../../../../../RimWorldWin64_Data/UnityStubs.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Waylith">
+      <HintPath Condition="Exists(' + "'" + 'D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data' + "'" + ')">D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/Waylith.dll</HintPath>
+      <HintPath Condition="!Exists(' + "'" + 'D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data' + "'" + ')">../../../../../RimWorldWin64_Data/Waylith.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+</ItemGroup>
   <PropertyGroup>
     <StartAction>Program</StartAction>
     <StartProgram>$(SolutionDir)../../../../RimWorldWin64.exe</StartProgram>
@@ -51,7 +91,17 @@
     <Compatibility Update="..\..\..\Compatibility\MSS_Space_Armour.xml">
       <Link>Unlimited Name Length\Compatibility\MSS_Space_Armour.xml</Link>
     </Compatibility>
-  </ItemGroup>
+      <Reference Include="UnityStubs">
+      <HintPath Condition="Exists(' + "'" + 'D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data' + "'" + ')">D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/UnityStubs.dll</HintPath>
+      <HintPath Condition="!Exists(' + "'" + 'D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data' + "'" + ')">../../../../../RimWorldWin64_Data/UnityStubs.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Waylith">
+      <HintPath Condition="Exists(' + "'" + 'D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data' + "'" + ')">D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/Waylith.dll</HintPath>
+      <HintPath Condition="!Exists(' + "'" + 'D:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data' + "'" + ')">../../../../../RimWorldWin64_Data/Waylith.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+</ItemGroup>
   <Target Name="PostBuild" AfterTargets="Build" Condition=" '$(Configuration)' == 'Release' ">
     <RemoveDir Condition="Exists('../../../Release')" Directories="../../../Release" />
     <Delete Condition="Exists('../../../Unlimited_Name_Length.zip')" Files="../../../Unlimited_Name_Length.zip" />
@@ -63,4 +113,6 @@
     <ZipDirectory DestinationFile="../../../Unlimited_Name_Length.zip" SourceDirectory="../../../Release" />
   </Target>
 </Project>
+
+
 
