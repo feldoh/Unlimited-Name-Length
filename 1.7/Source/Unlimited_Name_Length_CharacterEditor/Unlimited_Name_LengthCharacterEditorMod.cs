@@ -17,7 +17,7 @@ public class Unlimited_Name_LengthMod : Mod
 #endif
 
         Harmony harmony = new Harmony("Feldoh.rimworld.Unlimited_Name_Length.characteredit");
-        harmony.PatchAll();
+        harmony.PatchAll(Assembly.GetExecutingAssembly());
     }
 }
 
